@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+</head>
+<body>
+
+<h1>👑 Admin Dashboard</h1>
+
+<p>Bienvenue <strong th:text="${username}"></strong></p>
+
+<hr>
+
+<div>
+    <p>👥 Total utilisateurs : <strong th:text="${totalUsers}"></strong></p>
+    <p>📚 Total notes : <strong th:text="${totalNotes}"></strong></p>
+    <p>⏳ Demandes en attente : <strong th:text="${pendingRequests}"></strong></p>
+</div>
+
+<hr>
+
+<a href="/admin/requests">📄 Voir les demandes</a>
+<br><br>
+
+<form th:action="@{/logout}" method="post">
+    <button type="submit">Déconnexion</button>
+</form>
+
+</body>
+</html>

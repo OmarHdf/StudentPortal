@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Demande d'accès aux notes</title>
+</head>
+<body>
+<h2>Demande d'accès à votre classe</h2>
+<form th:action="@{/notes/request}" method="post">
+    <label>Classe:</label>
+    <select name="classeId">
+        <option th:each="classe : ${classes}" th:value="${classe.id}" th:text="${classe.name}"></option>
+    </select>
+    <button type="submit">Demander l'accès</button>
+</form>
+</body>
+</html>

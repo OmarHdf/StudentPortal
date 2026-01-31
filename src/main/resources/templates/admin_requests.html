@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Demandes d’accès</title>
+</head>
+<body>
+
+<h2>📄 Demandes de notes</h2>
+
+<table border="1">
+    <tr>
+        <th>Étudiant</th>
+        <th>Classe</th>
+        <th>Status</th>
+    </tr>
+
+    <tr th:each="req : ${requests}">
+        <td th:text="${req.student.username}"></td>
+        <td th:text="${req.classe.name}"></td>
+        <td th:text="${req.status}"></td>
+    </tr>
+</table>
+
+<br>
+<a href="/admin/dashboard">⬅ Retour dashboard</a>
+
+</body>
+</html>
