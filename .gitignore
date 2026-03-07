@@ -1,8 +1,18 @@
+# Java / Maven
 target/
-*.log
 *.class
-*.jar
-*.war
+*.log
+
+# IntelliJ / Eclipse
+*.iml
 .idea/
-.vscode/
-.DS_Store
+*.project
+*.classpath
+
+# Docker
+*.env
+docker-compose.override.yml
+
+# Node / Frontend
+node_modules/
+dist/
