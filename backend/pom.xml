@@ -99,10 +99,12 @@
         </plugins>
     </build>
          <distributionManagement>
+   
     <repository>
-        <id>maven-releases</id>
-        <url>http://localhost:8081/repository/maven-releases/</url>
+        <id>maven-releases1</id>
+        <url>http://localhost:8081/repository/maven-releases1/</url>
     </repository>
+
 
     <snapshotRepository>
         <id>maven-snapshots</id>
